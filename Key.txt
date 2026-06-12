@@ -1,0 +1,5 @@
+{
+  "license_key": "KEY-J74S8DHVY2",
+  "validity": "30 Days",
+  "expiry": "2026-07-09"
+}
